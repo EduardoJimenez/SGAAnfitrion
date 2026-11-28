@@ -1,7 +1,7 @@
 {
   "name": "@sga/anfitrion",
-  "version": "0.1.0",
-  "description": "Contrato de anfitrión de la familia SGA: lo que un anfitrión entrega a los plugins que carga con Native Federation.",
+  "version": "0.2.0",
+  "description": "Contrato de anfitrión de la familia SGA: cómo un anfitrión y un plugin Web Component se comunican por el DOM.",
   "private": true,
   "type": "module",
   "main": "dist/index.js",
@@ -21,12 +21,7 @@
     "build": "tsc -p tsconfig.json",
     "prepare": "tsc -p tsconfig.json"
   },
-  "peerDependencies": {
-    "@angular/core": "^22.2.0"
-  },
   "devDependencies": {
-    "@angular/core": "^22.2.2",
-    "rxjs": "~7.8.0",
     "typescript": "~6.0.2"
   }
 }
