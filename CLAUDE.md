@@ -23,6 +23,10 @@ Cada anfitrión y cada plugin lo instalan como dependencia local
 
 ## Reglas
 
+- **Cada aplicación sigue operando sola.** Ser anfitrión o plugin se agrega, nunca se exige: un
+  anfitrión sin plugins configurados funciona igual que antes, un plugin que no carga solo quita
+  su entrada del menú, y una aplicación que expone pantallas como plugin conserva su propia URL,
+  su inicio de sesión y su despliegue.
 - **Un solo paquete compartido.** Si el anfitrión y el plugin tuvieran copias distintas, el token
   sería otro objeto y el plugin no recibiría nada. Por eso va en `shared` de los dos
   `federation.config.js`, con `singleton: true`.
