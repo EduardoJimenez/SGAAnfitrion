@@ -53,7 +53,8 @@ export interface ServiciosAnfitrion {
   /** Si el usuario conectado puede hacer esa acción en la empresa activa. */
   puede(accion: AccionAnfitrion): boolean;
   /**
-   * URL absoluta de una ruta de la API del anfitrión. La sesión viaja en la
+   * URL absoluta de una ruta de la API del anfitrión, relativa a su raíz (sin el
+   * prefijo `/api/v1`: `/empresas/2/...`). La sesión viaja en la
    * cookie del anfitrión: el plugin nunca recibe credenciales.
    */
   urlApi(ruta: string): string;
