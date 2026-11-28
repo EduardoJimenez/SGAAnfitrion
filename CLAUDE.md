@@ -5,10 +5,10 @@ Guía para Claude Code (claude.ai/code) al trabajar en este repositorio.
 ## Qué es esto
 
 `@sga/anfitrion`: el **contrato de anfitrión** de la familia SGA. Un plugin es un Web Component
-con su propio Angular (hoy, la caja de SGAComercio). Un anfitrión (SGATribuWeb, el agente de caja,
+con su propio Angular (hoy, la caja de SGAComer). Un anfitrión (SGATribuWeb, el agente de caja,
 un shell autónomo o cualquier sistema, aunque no sea Angular) lo carga con `import()` y se comunica
 con él solo por el DOM. Es neutral: no pertenece a ninguna aplicación. El porqué y las mediciones
-que decidieron el Web Component sobre Native Federation, en `c:\SGA\SGAComercio\docs\CONCEPTO.md`.
+que decidieron el Web Component sobre Native Federation, en `c:\SGA\SGAComer\docs\CONCEPTO.md`.
 
 Todo en español, como el resto de la familia.
 
