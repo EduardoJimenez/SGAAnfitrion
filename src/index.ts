@@ -72,6 +72,12 @@ export interface PropiedadesPlugin {
   /** `true` con el modo oscuro del anfitrión encendido. */
   oscuro: boolean;
   /**
+   * El ambiente con el que el anfitrión emite: pruebas (`test`) o producción (`prod`). Opcional:
+   * un plugin que emite no lo hace mientras el anfitrión no lo diga, para no emitir en producción
+   * por descuido.
+   */
+  ambiente?: 'test' | 'prod';
+  /**
    * La parte de la URL que le toca al plugin (`caja`, `articulos/15`). El
    * anfitrión es dueño de la URL: el plugin no usa un router propio sobre ella.
    */
